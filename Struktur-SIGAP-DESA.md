@@ -1,0 +1,1 @@
+SIGAP DESA menggunakan Tailwind CSS untuk front-end dan _pure_ PHP untuk back-end.
