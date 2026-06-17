@@ -3,3 +3,4 @@ Berikut adalah beberapa rekomendasi untuk batch kedepan.
 * Implementasi role RT
 * Menggunakan DaisyUI dengan Tailwind CSS untuk mengurangi class yang ada di html
 * Menambahkan lebih banyak visualisasi pada halaman Home
+* Implementasi keamanan data
