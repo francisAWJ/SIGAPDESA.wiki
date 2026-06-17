@@ -2,7 +2,7 @@
 
 - Front-end: Tailwind CSS
 - Back-end: PHP murni
-- Visualisasi pada halaman Home: Power BI
+- Visualisasi pada halaman Home: Power BI, Chart.js
 - Peta pada Peta Sebaran Evakuasi: LeafletJS
 
 # Gambaran Umum Struktur Website
